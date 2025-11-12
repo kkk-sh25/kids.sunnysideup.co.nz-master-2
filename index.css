@@ -55,16 +55,12 @@ td, th {
     position: relative;
     border-style: solid;
     border-color: rgb(226, 217, 211);
-    
-   
 }
-
 
 
 th {
     background-color: #fff;
     color: #ddd;
-    
 }
 
 
@@ -182,7 +178,7 @@ input::-webkit-inner-spin-button {
     transition: all 0.2s;
     text-decoration: none;
     font-size: 1rem!important;
- 
+ /*removed margin for a better position of restart*/
   
 }
 .restart a svg {
